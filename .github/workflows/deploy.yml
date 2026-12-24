@@ -11,7 +11,7 @@ permissions:
 
 env:
   AWS_REGION: ap-south-1
-  ECR_REPOSITORY: my-eks-app
+  ECR_REPOSITORY: 368036274698.dkr.ecr.ap-south-1.amazonaws.com/my-eks-app
   EKS_CLUSTER_NAME: APP
 
 jobs:
