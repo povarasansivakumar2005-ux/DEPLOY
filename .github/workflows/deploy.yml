@@ -47,7 +47,6 @@ jobs:
       - name: Deploy to Amazon EKS
         run: |
           kubectl apply -f service.yaml
-          kubectl apply -f ingress.yaml
           kubectl apply -f deployment.yaml
           kubectl set image deployment/my-eks-app my-eks-app="$IMAGE_URI"
           kubectl rollout status deployment/my-eks-app --timeout=5m
